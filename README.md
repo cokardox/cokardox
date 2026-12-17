@@ -16,8 +16,7 @@
     - <img src="https://www.vectorlogo.zone/logos/nodejs/nodejs-icon.svg" alt="spring" width="15" height="15" margin-right="3px"/> Node.js -->
 - :speech_balloon: How to reach me **oscar.ferdez@gmail.com**
 - :link: Connect with me: <a href="https://www.linkedin.com/in/oscar-fernandezs" target="_blank"><img align="center" src="https://raw.githubusercontent.com/Dhamary08/Email-Sign/master/linkedin-in.png" alt="Jaime%20Reyes" height="30" width="25"/></a>
-- I’m currently working on:
-    - :earth_americas: I'm Co-Founder at Solucionex Tco. 
+
  
 
 
